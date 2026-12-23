@@ -1,4 +1,4 @@
-### Total: 415 days, 2453.9499999999998181010596454 km.
+### Total: 416 days, 2460.0999999999999090505298227 km.
 
 
 ![Monthly](https://github.com/prime167/MyRunningLog/blob/main/data/CumulativeTrendByMonth.png)
